@@ -1,3 +1,5 @@
+
+
 # AgentBridge
 
 Connect AI agents to your web and mobile applications with ease.
@@ -48,6 +50,8 @@ npm install @agentbridge/react-native  # For React Native applications
 # Communication Providers
 npm install @agentbridge/provider-ably     # For using Ably as communication provider
 npm install @agentbridge/provider-firebase # For using Firebase as communication provider
+npm install @agentbridge/provider-pusher   # For using Pusher as communication provider
+npm install @agentbridge/provider-supabase # For using Supabase as communication provider
 ```
 
 For more detailed installation instructions, see [Installation Guide](docs/getting-started/installation.md).
@@ -91,4 +95,4 @@ Contributions are welcome! See [Contributing Guide](CONTRIBUTING.md) for details
 
 ## License
 
-MIT 
+MIT
